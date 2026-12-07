@@ -1,2 +1,6 @@
-# patient-record-system
-Command-line patient record system in Python: add, search, and view patient records using file handling. Uses fictional data.
+# Patient Record System
+
+A beginner Python project that stores, searches, and retrieves patient records
+(name, age, diagnosis) in a text file through a simple menu.
+
+Note: all data is fictional.
